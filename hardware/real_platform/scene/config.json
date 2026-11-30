@@ -1,0 +1,45 @@
+{
+  "name": "real",
+  "revision": "real_platform_candidate_v1",
+  "status": "layout-and-rigid-body-test-only; awaiting measurements and redesigned tool",
+  "table_top_world_z_m": 0,
+  "base_position_m": [
+    -0.47,
+    0,
+    0.003
+  ],
+  "base_yaw_rad": -1.5707963267948966,
+  "q_initial_rad": [
+    1.2584498710357694,
+    -1.5046466275181765,
+    2.3479564238568815,
+    -2.2769942260320857,
+    -1.61490481979039,
+    2.832275332819983
+  ],
+  "q_initial_deg": [
+    72.10386633913232,
+    -86.20990141538434,
+    134.52799356762915,
+    -130.4621591272959,
+    -92.52723048932413,
+    162.27742298959558
+  ],
+  "source_preview_q_rad": [
+    -0.312346455759127,
+    -1.5046466275181765,
+    2.3479564238568815,
+    -2.2769942260320857,
+    -1.61490481979039,
+    2.832275332819983
+  ],
+  "J1_delta_rad": 1.5707963267948966,
+  "J2_to_J6_unchanged": true,
+  "direction_evidence": "User selected simulation reference: prior simulation J1 +90 deg = 72.103866 deg; pendant 76.79 deg is a qualitative reference only",
+  "training_enabled": false,
+  "collisions": "table/plate exact box geometry; profile/caster conservative box envelopes; existing robot collision hulls",
+  "tool_status": "existing knife and flange, not redesigned Nakiri mount",
+  "food": "not simulated; preview asset only",
+  "tool_bundle_provenance": "/dataHDD/dong/Assets/Cutting_DEV/robots/ur10e_ati_ikea_fdcc_v2",
+  "runtime_assets": "meshes/ (all XML assets bundled; original tool bundle needed only for rebuilding from source)"
+}

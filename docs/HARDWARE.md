@@ -161,3 +161,11 @@ DiSECt软化弹簧与BladeMaster切削参数不能数值互换。当前材料/�
 建议 /dataHDD/dong/Experiments/Cutting_DEV/real2sim/<date>/<session>/。
 待办维护在[研究计划](RESEARCH.md#next-work)，测量结果写[结果](RESULTS.md)；
 不再新增设备交接清单。
+
+## 新平台与 Nakiri 候选资产（2026-12-01）
+
+[平台说明与预览](../hardware/real_platform/README.md)保存用户确认的金属板、UR10e位置、
+J1=72.103866°的仿真参考姿态，以及可用相对路径加载的场景。
+[新刀说明](../hardware/nakiri/README.md)保存108 mm柄长、实测截面和刀片渐薄外形。
+此处的 real 是独立布局候选，不替换本文前述旧刀训练bundle、ROS现场配置或真机标定。
+新刀架和法兰尚未设计接入，原切割任务及其奖励未改动。

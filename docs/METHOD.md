@@ -251,3 +251,10 @@ Torch/Warp共享显存：默认physics/reset前释放空闲Torch缓存，
 支持expandable_segments，按Warp高水位+1 GiB检查余量；
 不自动减环境数、不吞OOM。日志区分当前阶段峰值与已结束阶段。
 实测修复/旧任务结果只在[结果](RESULTS.md)记录，不在方法里累积开发日记。
+
+## Standalone real-platform assets (2026-12-01)
+
+The [real-platform package](../hardware/real_platform/README.md) and
+[measured Nakiri](../hardware/nakiri/README.md) are versioned layout/geometry
+candidates. Their source generators and diagnostic joint-hold check do not change
+training, FDCC, task rewards, collision rules of the active task, or deployed tool transforms.

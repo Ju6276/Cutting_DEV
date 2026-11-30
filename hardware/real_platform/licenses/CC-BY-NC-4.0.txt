@@ -1,0 +1,9 @@
+DiSECt food geometry attribution and license notice
+Source: NVIDIA DiSECt food dataset, https://github.com/NVlabs/DiSECt
+License: Creative Commons Attribution-NonCommercial 4.0 International
+https://creativecommons.org/licenses/by-nc/4.0/
+Full legal terms: https://creativecommons.org/licenses/by-nc/4.0/legalcode.en
+Changes: cucumber surface extracted from the project-prepared volumetric asset,
+transformed into table coordinates and coloured for visualization only.
+Only render/food_mesh.json.gz uses this food geometry. No endorsement implied.
+This notice is attribution and a link to the license, not a copy of the legal code.

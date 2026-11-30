@@ -1,0 +1,13 @@
+<?xml version="1.0"?>
+<robot name="ikea_nakiri_user_mass">
+<link name="knife">
+<inertial><origin xyz="0.1645434828 -2.960737173e-09 0.03717904157"/><mass value="0.31"/><inertia ixx="4.74819477e-05" ixy="6.134052051e-11" ixz="-0.0001463866614" iyy="0.002526102617" iyz="3.599213346e-10" izz="0.002484357685"/></inertial>
+<visual><geometry><mesh filename="meshes/blade.stl"/></geometry><material name="blade"><color rgba=".7 .73 .76 1"/></material></visual>
+<visual><geometry><mesh filename="meshes/bolster.stl"/></geometry><material name="bolster"><color rgba=".7 .73 .76 1"/></material></visual>
+<visual><geometry><mesh filename="meshes/handle_wood.stl"/></geometry><material name="handle_wood"><color rgba=".1 .11 .12 1"/></material></visual>
+<visual><geometry><mesh filename="meshes/rivet.stl"/></geometry><material name="rivet"><color rgba=".7 .73 .76 1"/></material></visual>
+<collision><geometry><mesh filename="meshes/blade_collision.stl"/></geometry></collision>
+<collision><geometry><mesh filename="meshes/bolster_collision.stl"/></geometry></collision>
+<collision><geometry><mesh filename="meshes/handle_collision.stl"/></geometry></collision>
+</link>
+</robot>

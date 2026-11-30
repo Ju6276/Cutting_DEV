@@ -1,0 +1,22 @@
+{
+  "glb_parts": 5,
+  "glb_bounds_m": [
+    [
+      0.0,
+      -0.011500000022351742,
+      0.0
+    ],
+    [
+      0.3199999928474426,
+      0.011500000022351742,
+      0.05848173424601555
+    ]
+  ],
+  "all_stl_watertight_positive_volume": true,
+  "inertia_eigenvalues": [
+    3.393672751730516e-05,
+    0.0021851440686811584,
+    0.0022140524757595405
+  ],
+  "note": "Asset structure only; no physics-engine integration or contact validation."
+}
