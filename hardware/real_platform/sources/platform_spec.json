@@ -48,7 +48,15 @@
     "mount_plate_support": "same aluminum profile top surface as the wood tabletop",
     "mount_plate_top_above_tabletop_mm": 3,
     "robot_base_centered_on_mount_plate": true,
-    "robot_working_direction": "from side opening toward tabletop interior"
+    "robot_working_direction": "from side opening toward tabletop interior",
+    "upper_adapter": {
+      "file": "../flange/UR_10.stl",
+      "material": "PLA",
+      "UR_dowel_direction": "tool0 -Y",
+      "ATI_dowel_direction": "+X",
+      "ATI_forward_reference": "+Y",
+      "lower_holder": "existing, future redesign for forward knife"
+    }
   },
   "not_yet_measured": [
     "mapping of confirmed working direction to UR10e base axes / J1 zero (verify using robot model and real mounting)",
@@ -84,7 +92,7 @@
   },
   "scene_option": {
     "name": "real",
-    "revision": "real_platform_candidate_v1",
+    "revision": "real_platform_pinned_flange_v2",
     "status": "CAD layout candidate, awaiting real measurements and flange/knife-holder redesign",
     "active_training_scene": false,
     "existing_simulation_preserved": true,

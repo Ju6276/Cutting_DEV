@@ -79,3 +79,15 @@ config={'name':'real','revision':'real_platform_candidate_v1','status':'layout-a
 (out/'config.json').write_text(json.dumps(config,indent=2))
 report={'pose_equivalence_error_m':err,'joint_limits_passed':True,'initial_contacts':initial,'hold_simulated_seconds':2,'hold_control':'diagnostic joint PD plus model bias compensation, not FDCC or hardware servo validation','max_joint_error_rad':max_error,'max_joint_speed_rad_s':max_speed,'penetrating_contact_pairs':sorted(unexpected),'finite_state':True,'warnings':[int(w.number) for w in d.warning],'checks_do_not_cover':['full cutting trajectory','food dynamics','FDCC coupled cutting','real safety limits and cables','unmeasured flange/holder'],'status':'passed' if max_error<1e-3 and not unexpected else 'needs_review'}
 (out/'checks.json').write_text(json.dumps(report,indent=2));print(json.dumps({'config':config,'checks':report},indent=2))
+
+# Final current assembly: install the supplied pinned adapter and recheck the result.
+sys.path.insert(0,str(p.parent/'flange'))
+from install_flange import install
+install(out, out/'flange_alignment.json')
+sys.path.insert(0,str(p.parent))
+from verify_scene import verify
+final_report=verify(out)
+(out/'checks.json').write_text(json.dumps(final_report,indent=2)+'\n')
+final_model=mujoco.MjModel.from_xml_path(str(out/'scene.xml'))
+mujoco.mj_saveModel(final_model,str(out/'scene.mjb'))
+print(json.dumps(final_report,indent=2))

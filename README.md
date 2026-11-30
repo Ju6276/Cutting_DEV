@@ -31,5 +31,6 @@ Start from the [runtime guide](docs/OPERATIONS.md); assets and runs remain outsi
 plate, centered UR10e, selected J1 = 72.103866°, portable scene and render sources.
 [Measured Nakiri README](hardware/nakiri/README.md): current 108 mm handle model,
 2D dimensions and 3D assets. These are standalone hardware candidates; the new
-knife/mount is not installed in the training task. Unlike datasets and run outputs,
+Nakiri/lower holder is not installed in the training task. The supplied pinned PLA
+upper adapter is installed in the standalone real scene. Unlike datasets and run outputs,
 these explicitly requested compact hardware assets are versioned here.

@@ -1,28 +1,22 @@
 {
-  "pose_equivalence_error_m": 5.752841273697868e-16,
-  "joint_limits_passed": true,
-  "initial_contacts": [],
+  "status": "passed",
+  "mujoco_version": "3.16.0",
+  "relative_assets_verified": true,
+  "exact_keyframe_verified": true,
+  "q_deg": [
+    72.10386633913232,
+    -86.20990141538434,
+    134.52799356762915,
+    -130.4621591272959,
+    -92.52723048932413,
+    162.27742298959558
+  ],
+  "initial_knife_control_m": [
+    0.0551232552313979,
+    -0.10400554099706494,
+    0.06502158847229535
+  ],
   "hold_simulated_seconds": 2,
-  "hold_control": "diagnostic joint PD plus model bias compensation, not FDCC or hardware servo validation",
   "max_joint_error_rad": 0.0,
-  "max_joint_speed_rad_s": 0.0,
-  "penetrating_contact_pairs": [],
-  "finite_state": true,
-  "warnings": [
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0
-  ],
-  "checks_do_not_cover": [
-    "full cutting trajectory",
-    "food dynamics",
-    "FDCC coupled cutting",
-    "real safety limits and cables",
-    "unmeasured flange/holder"
-  ],
-  "status": "passed"
+  "scope": "rigid-body diagnostic PD hold; not FDCC, cutting or hardware validation"
 }

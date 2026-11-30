@@ -258,3 +258,8 @@ The [real-platform package](../hardware/real_platform/README.md) and
 [measured Nakiri](../hardware/nakiri/README.md) are versioned layout/geometry
 candidates. Their source generators and diagnostic joint-hold check do not change
 training, FDCC, task rewards, collision rules of the active task, or deployed tool transforms.
+
+2026-12-01: the standalone real scene now contains the supplied pinned PLA adapter.
+ATI mounting/reference transforms and rigid-body inertia were updated there only.
+The active training and ROS sensor contracts are unchanged; see
+[flange alignment](../hardware/real_platform/flange/README.md).

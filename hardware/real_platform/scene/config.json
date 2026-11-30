@@ -1,6 +1,6 @@
 {
   "name": "real",
-  "revision": "real_platform_candidate_v1",
+  "revision": "real_platform_pinned_flange_v2",
   "status": "layout-and-rigid-body-test-only; awaiting measurements and redesigned tool",
   "table_top_world_z_m": 0,
   "base_position_m": [
@@ -38,8 +38,11 @@
   "direction_evidence": "User selected simulation reference: prior simulation J1 +90 deg = 72.103866 deg; pendant 76.79 deg is a qualitative reference only",
   "training_enabled": false,
   "collisions": "table/plate exact box geometry; profile/caster conservative box envelopes; existing robot collision hulls",
-  "tool_status": "existing knife and flange, not redesigned Nakiri mount",
+  "tool_status": "User UR_10 PLA adapter; existing holder clocked +90 deg about ATI Z. Knife direction is ATI -X, not final forward +Y; new holder pending.",
   "food": "not simulated; preview asset only",
   "tool_bundle_provenance": "/dataHDD/dong/Assets/Cutting_DEV/robots/ur10e_ati_ikea_fdcc_v2",
-  "runtime_assets": "meshes/ (all XML assets bundled; original tool bundle needed only for rebuilding from source)"
+  "runtime_assets": "meshes/ (all XML assets bundled; original tool bundle needed only for rebuilding from source)",
+  "assembly_axes": "UR tool0 -Y dowel; ATI +X dowel; ATI +Y is the forward reference",
+  "sensor_origin": "ATI drawing 9230-05-1315: 3.5 mm from mounting face",
+  "flange_material": "PLA; solid density estimate 1240 kg/m3, infill unmeasured"
 }

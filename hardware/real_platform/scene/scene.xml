@@ -70,13 +70,12 @@
                     <body name="flange" quat="0.5 -0.5 -0.5 -0.5">
                       <body name="tool0" quat="0.5 0.5 0.5 0.5">
                         <body name="user_ur_adapter">
-                          <inertial pos="4.09871e-08 -3.24705e-08 0.0230877" quat="0.991464 -1.0713e-06 -1.71842e-06 -0.130377" mass="0.110846" diaginertia="5.99735e-05 5.99735e-05 3.71766e-05" />
                           <geom quat="1 0 0 0" type="mesh" mesh="flange" />
-                          <body name="ati_mini45_body" pos="0 0 0.06985">
+                          <body name="ati_mini45_body" pos="0 0 0.07085">
                             <inertial pos="0 0 0" quat="0.5 0.5 -0.5 0.5" mass="0.0917" diaginertia="2.32116e-05 1.34894e-05 1.34894e-05" />
                             <geom size="0.0225 0.00785" type="cylinder" />
-                            <body name="ati_sensing_frame" pos="0 0 0.00785" quat="0.707107 0 0 -0.707107">
-                              <body name="knife_mount" quat="0.707107 0 0 0.707107">
+                            <body name="ati_sensing_frame" pos="0 0 -0.00435" quat="1 0 0 0">
+                              <body name="knife_mount" quat="0.7071067811865476 0 0 0.7071067811865475" pos="0 0 0.0122">
                                 <body name="user_knife_holder">
                                   <inertial pos="1.33626e-06 -0.00800961 0.0588376" quat="0.911482 0.41134 2.03985e-05 3.30503e-06" mass="0.182681" diaginertia="0.000223374 0.000139064 0.000112233" />
                                   <geom quat="1 0 0 0" type="mesh" mesh="holder" />
@@ -92,7 +91,7 @@
                               </body>
                             </body>
                           </body>
-                        </body>
+                        <inertial pos="2.3143482464838137e-06 -2.7622390383767885e-05 0.02363375035529244" mass="0.11352240390942862" fullinertia="6.911568045708248e-05 6.904238929807984e-05 3.8264724809245234e-05 -5.50660880115394e-12 -1.0336231766103874e-08 -8.017424810382917e-08" /></body>
                       </body>
                     </body>
                   </body>
