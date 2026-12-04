@@ -1,6 +1,6 @@
-# FJÄLLRÖDING Nakiri：最新手柄实测版
+# FJÄLLRÖDING Nakiri：实测尺寸模型
 
-更新：2026-12-01。资产版本 measured_handle_v4；只保存最新 2D/3D 和生成源，不保留已替换的旧版。
+[完整3D模型](nakiri_visual.glb) · [Blender场景](nakiri_studio.blend) · [尺寸图](nakiri_dimensions_v5.pdf)
 
 ![最新尺寸图](nakiri_dimensions_v5.png)
 
@@ -22,6 +22,7 @@
 
 ## 文件与复现
 
+- `nakiri_studio.blend`：可直接打开的Blender模型与布光场景，无外部纹理依赖。
 - `nakiri_visual.glb`：米制可视化模型；`meshes/`：STL/OBJ、碰撞候选及外观纹理。
 - `nakiri_dimensions_v5.pdf/png/svg`：尺寸图；`physical_properties.json`：尺寸来源、质量、惯量；`asset_checks.json`：验证结果。
 - 坐标原点：刀尖前端x=0、刀片中面y=0、最低刀口z=0；+x朝柄尾，+y厚度，+z向上。
