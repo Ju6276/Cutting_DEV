@@ -1,10 +1,7 @@
 <mujoco model="ur10e_robot">
   <compiler angle="radian" inertiafromgeom="false" />
-
   <option timestep="0.001" gravity="0 0 -9.8" integrator="implicitfast" />
-
   <size nkey="1" />
-
   <asset>
     <mesh name="base" file="meshes/base.stl" />
     <mesh name="shoulder" file="meshes/shoulder.stl" />
@@ -16,8 +13,14 @@
     <mesh name="flange" file="meshes/flange.stl" />
     <mesh name="holder" file="meshes/holder.stl" />
     <mesh name="knife" file="meshes/knife.stl" />
+    <mesh name="camera_support_19" file="meshes/camera_support_19.stl" />
+    <mesh name="camera_support_20" file="meshes/camera_support_20.stl" />
+    <mesh name="camera_support_21" file="meshes/camera_support_21.stl" />
+    <mesh name="camera_support_22" file="meshes/camera_support_22.stl" />
+    <mesh name="camera_support_23" file="meshes/camera_support_23.stl" />
+    <mesh name="camera_support_24" file="meshes/camera_support_24.stl" />
+    <mesh name="camera_support_25" file="meshes/camera_support_25.stl" />
   </asset>
-
   <worldbody>
     <geom name="wood_main" size="0.47 0.6 0.006" pos="0.13 0 -0.006" type="box" friction="0.2" rgba="0.48 0.31 0.17 1" />
     <geom name="wood_left_near" size="0.13 0.235 0.006" pos="-0.47 -0.365 -0.006" type="box" friction="0.2" rgba="0.48 0.31 0.17 1" />
@@ -91,7 +94,8 @@
                               </body>
                             </body>
                           </body>
-                        <inertial pos="2.3143482464838137e-06 -2.7622390383767885e-05 0.02363375035529244" mass="0.11352240390942862" fullinertia="6.911568045708248e-05 6.904238929807984e-05 3.8264724809245234e-05 -5.50660880115394e-12 -1.0336231766103874e-08 -8.017424810382917e-08" /></body>
+                          <inertial pos="2.3143482464838137e-06 -2.7622390383767885e-05 0.02363375035529244" mass="0.11352240390942862" fullinertia="6.911568045708248e-05 6.904238929807984e-05 3.8264724809245234e-05 -5.50660880115394e-12 -1.0336231766103874e-08 -8.017424810382917e-08" />
+                        </body>
                       </body>
                     </body>
                   </body>
@@ -106,8 +110,23 @@
     <body name="mounting_plate">
       <geom name="mounting_plate_geom" size="0.13 0.13 0.0075" pos="-0.47 0 -0.0045" type="box" friction="0.2" rgba="0.55 0.58 0.62 1" />
     </body>
+    <body name="camera_support">
+      <geom name="camera_support_19_visual" type="mesh" mesh="camera_support_19" contype="0" conaffinity="0" group="2" rgba=".55 .60 .65 1" />
+      <geom name="camera_support_19_collision" type="box" pos="0.61000000000000021 -0.52249999999999996 -0.079500000000000001" size="0.12000000000000002 0.02250000000000002 0.022499999999999996" friction=".2 .005 .0001" group="3" rgba=".55 .60 .65 0" />
+      <geom name="camera_support_20_visual" type="mesh" mesh="camera_support_20" contype="0" conaffinity="0" group="2" rgba=".55 .60 .65 1" />
+      <geom name="camera_support_20_collision" type="box" pos="0.61000000000000032 0.52249999999999996 -0.079500000000000293" size="0.11999999999999997 0.022500000000000075 0.022499999999999999" friction=".2 .005 .0001" group="3" rgba=".55 .60 .65 0" />
+      <geom name="camera_support_21_visual" type="mesh" mesh="camera_support_21" contype="0" conaffinity="0" group="2" rgba=".55 .60 .65 1" />
+      <geom name="camera_support_21_collision" type="box" pos="0.6675000000000002 -0.52249999999999996 0.48799999999999999" size="0.022500000000000131 0.022500000000000075 0.54499999999999993" friction=".2 .005 .0001" group="3" rgba=".55 .60 .65 0" />
+      <geom name="camera_support_22_visual" type="mesh" mesh="camera_support_22" contype="0" conaffinity="0" group="2" rgba=".55 .60 .65 1" />
+      <geom name="camera_support_22_collision" type="box" pos="0.6675000000000002 0.52249999999999996 0.48799999999999982" size="0.022500000000000187 0.02250000000000002 0.54500000000000015" friction=".2 .005 .0001" group="3" rgba=".55 .60 .65 0" />
+      <geom name="camera_support_23_visual" type="mesh" mesh="camera_support_23" contype="0" conaffinity="0" group="2" rgba=".55 .60 .65 1" />
+      <geom name="camera_support_23_collision" type="box" pos="0.86500000000000032 -0.52249999999999996 0.97050000000000192" size="0.17499999999999993 0.02250000000000002 0.022499999999999964" friction=".2 .005 .0001" group="3" rgba=".55 .60 .65 0" />
+      <geom name="camera_support_24_visual" type="mesh" mesh="camera_support_24" contype="0" conaffinity="0" group="2" rgba=".55 .60 .65 1" />
+      <geom name="camera_support_24_collision" type="box" pos="0.86500000000000044 0.52249999999999996 0.97050000000000192" size="0.17500000000000004 0.022500000000000048 0.022499999999999964" friction=".2 .005 .0001" group="3" rgba=".55 .60 .65 0" />
+      <geom name="camera_support_25_visual" type="mesh" mesh="camera_support_25" contype="0" conaffinity="0" group="2" rgba=".55 .60 .65 1" />
+      <geom name="camera_support_25_collision" type="box" pos="0.95500000000000029 -8.3266726846886741e-17 0.97050000000000192" size="0.045000000000000095 0.5 0.02250000000000002" friction=".2 .005 .0001" group="3" rgba=".55 .60 .65 0" />
+    </body>
   </worldbody>
-
   <contact>
     <exclude body1="base_link_inertia" body2="shoulder_link" />
     <exclude body1="forearm_link" body2="wrist_1_link" />
@@ -122,7 +141,6 @@
     <exclude body1="base_link" body2="mounting_plate" />
     <exclude body1="base_link_inertia" body2="mounting_plate" />
   </contact>
-
   <actuator>
     <general name="shoulder_pan_joint_torque" joint="shoulder_pan_joint" ctrlrange="-330 330" ctrllimited="true" />
     <general name="shoulder_lift_joint_torque" joint="shoulder_lift_joint" ctrlrange="-330 330" ctrllimited="true" />
@@ -131,7 +149,6 @@
     <general name="wrist_2_joint_torque" joint="wrist_2_joint" ctrlrange="-54 54" ctrllimited="true" />
     <general name="wrist_3_joint_torque" joint="wrist_3_joint" ctrlrange="-54 54" ctrllimited="true" />
   </actuator>
-
   <keyframe>
     <key name="real_start" qpos="1.2584498710357694 -1.5046466275181765 2.3479564238568815 -2.2769942260320857 -1.6149048197903899 2.8322753328199828" />
   </keyframe>

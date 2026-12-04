@@ -1,6 +1,6 @@
 {
   "name": "real",
-  "revision": "real_platform_pinned_flange_v2",
+  "revision": "real_platform_camera_support_v3",
   "status": "layout-and-rigid-body-test-only; awaiting measurements and redesigned tool",
   "table_top_world_z_m": 0,
   "base_position_m": [
@@ -44,5 +44,13 @@
   "runtime_assets": "meshes/ (all XML assets bundled; original tool bundle needed only for rebuilding from source)",
   "assembly_axes": "UR tool0 -Y dowel; ATI +X dowel; ATI +Y is the forward reference",
   "sensor_origin": "ATI drawing 9230-05-1315: 3.5 mm from mounting face",
-  "flange_material": "PLA; solid density estimate 1240 kg/m3, infill unmeasured"
+  "flange_material": "PLA; solid density estimate 1240 kg/m3, infill unmeasured",
+  "camera_support": {
+    "source": "conjunto completo (1).stp",
+    "solid_count": 7,
+    "side": "opposite robot, +X",
+    "upper_arms": "outward, beyond tabletop +X edge",
+    "collision": "one fixed conservative envelope per profile, not one box over the entire stand",
+    "camera_installed": false
+  }
 }

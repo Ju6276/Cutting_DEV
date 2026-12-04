@@ -20,6 +20,9 @@ wood=mat('Wood per user',(.48,.31,.17));al=mat('Aluminum frame',(.55,.60,.65),.6
 for a in load('mesh_data.json'):
  vs=[((v[0]-532.078475736152)/1000,(v[1]-522.5)/1000,(v[2]-57.421524263848)/1000) for v in a['vertices_mm']]
  mesh('CAD_'+str(a['id']),vs,a['faces'],wood if a['id'] in [16,17] else wheel if a['id'] in [12,13,14,15] else al)
+# The same extracted world-space meshes are used by the physical scene.
+for a in json.loads(gzip.decompress((p.parent/'camera_support/meshes.json.gz').read_bytes())):
+ mesh('Camera_support_'+str(a['id']),a['vertices'],a['faces'],al)
 bpy.ops.mesh.primitive_cube_add(size=1,location=(-.47,0,-.0045));o=bpy.context.object;o.name='Confirmed_260x260x15_plate';o.dimensions=(.260,.260,.015);o.data.materials.append(plate)
 robots=[]
 for variant,filename in [('table','robot_meshes_real.json')]:
@@ -40,7 +43,9 @@ s.render.resolution_x=1700;s.render.resolution_y=1400;s.render.resolution_percen
 
 def render(name,pos,look,scale):
  c.location=pos;c.rotation_euler=(Vector(look)-c.location).to_track_quat('-Z','Y').to_euler();c.data.ortho_scale=scale;s.render.filepath=str(out/name);bpy.ops.render.render(write_still=True)
-render('preview.png',(2.3,-3.2,2.0),(-.02,0,.15),2.5)
+render('preview.png',(2.6,-3.6,2.3),(.18,0,.22),2.8)
+render('side.png',(.18,-4,.24),(.18,0,.24),2.25)
+render('top.png',(.12,0,4),(.12,0,0),2.2)
 render('close.png',(1.5,-2.4,1.45),(-.15,0,.20),1.20)
 config=json.loads((p.parent/'scene/config.json').read_text());s['q_initial_rad']=config['q_initial_rad'];s['base_yaw_rad']=config['base_yaw_rad']
 bpy.ops.wm.save_as_mainfile(filepath=str(out/'real_platform.blend'))

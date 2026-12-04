@@ -1,6 +1,6 @@
-# Real 平台候选：260 mm 安装板与 UR10e
+# Real 平台候选：UR10e 与桌外相机支架
 
-更新：2026-12-01。本目录保存用户确认的新桌面布局、机器人姿态、可独立加载的 MuJoCo 场景，以及同一姿态的可复现渲染。**这是 real 场景选项，尚未成为训练或真机执行配置。**
+更新：2026-12-04。本目录保存用户确认的新桌面布局、机器人姿态、可独立加载的 MuJoCo 场景，以及同一姿态的可复现渲染。**这是 real 场景选项，尚未成为训练或真机执行配置。**
 
 ![用户选定的平台姿态](preview.png)
 
@@ -17,11 +17,14 @@
 
 **当前安装件：**已用用户提供的[带销PLA法兰](flange/README.md)替换上方转接件，并更新ATI位置、轴向、参考原点及质量惯量。ATI +Y是朝前基准。暂留原刀架和IKEA365+刀，旧刀架按孔位相对ATI安装+90°，所以刀尖当前为ATI −X；新刀架稍后设计成刀尖朝前。新的[Nakiri](../nakiri/README.md)仍是独立资产。
 
+**相机支架：**从新版 STEP 单独提取新增7根型材，整体移到机器人对面的 +X 桌边；上部短臂和横梁向桌外伸。使用与桌架相同的铝材外观，详细尺寸及侧视/俯视见[相机支架说明](camera_support/README.md)。当前只安装支架，没有擅自添加相机或镜头姿态。
+
 ## 文件和使用
 
-- [scene/scene.xml](scene/scene.xml)：包含机器人、六个力矩执行器、桌板、安装板和框架碰撞包络。`scene/meshes/` 是全部依赖，使用相对路径，无需旧服务器目录。
+- [scene/scene.xml](scene/scene.xml)：包含机器人、六个力矩执行器、桌板、安装板、桌架及新增相机支架碰撞包络。`scene/meshes/` 是全部依赖，使用相对路径，无需旧服务器目录。
 - [scene/config.json](scene/config.json)：选定姿态、坐标约定和状态。
 - [cad/platform.stp](cad/platform.stp)：用户提供的原始桌架 CAD。原 CAD 不含机器人和后来增加的金属板。
+- [cad/platform_with_camera_support.stp](cad/platform_with_camera_support.stp)：2026-12-04提供的新版平台CAD；仓库保留原始摆放，场景中仅将新增支架整体转到对侧。
 - [sources/platform_spec.json](sources/platform_spec.json)：CAD 尺寸与用户确认项，包含原 STEP 哈希；sources/solids.json 只保留重建碰撞包络所需的实体编号和包围盒。
 - `render/*.json.gz`：选定姿态的视觉网格快照（含原桌架、机器人和仅供示意的黄瓜）；没有隐藏的旧姿态机器人。
 - [sources/build_real_scene.py](sources/build_real_scene.py)：由原冻结机器人 bundle 重建的源脚本；已经打包的 XML 可以直接使用，无需重建。

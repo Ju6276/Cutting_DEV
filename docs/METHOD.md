@@ -263,3 +263,5 @@ training, FDCC, task rewards, collision rules of the active task, or deployed to
 ATI mounting/reference transforms and rigid-body inertia were updated there only.
 The active training and ROS sensor contracts are unchanged; see
 [flange alignment](../hardware/real_platform/flange/README.md).
+
+2026-12-04: the standalone real scene includes the seven added camera-stand profiles extracted from the user STEP. They are rigidly relocated to the opposite frame rail, with upper arms outside the tabletop. Rendering and per-profile collision envelopes share the same placed geometry; training/control interfaces are unchanged.

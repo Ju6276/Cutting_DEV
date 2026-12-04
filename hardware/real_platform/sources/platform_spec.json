@@ -56,6 +56,13 @@
       "ATI_dowel_direction": "+X",
       "ATI_forward_reference": "+Y",
       "lower_holder": "existing, future redesign for forward knife"
+    },
+    "camera_support": {
+      "source": "../cad/platform_with_camera_support.stp",
+      "side": "opposite robot",
+      "upper_arm_direction": "outward, beyond tabletop",
+      "material": "same aluminium as platform",
+      "camera_installed": false
     }
   },
   "not_yet_measured": [
@@ -92,8 +99,8 @@
   },
   "scene_option": {
     "name": "real",
-    "revision": "real_platform_pinned_flange_v2",
-    "status": "CAD layout candidate, awaiting real measurements and flange/knife-holder redesign",
+    "revision": "real_platform_camera_support_v3",
+    "status": "CAD layout candidate with user pinned flange and outward camera stand; final knife holder and real measurements pending",
     "active_training_scene": false,
     "existing_simulation_preserved": true,
     "rigid_body_preview_built": true,

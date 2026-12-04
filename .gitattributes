@@ -4,3 +4,4 @@ integrations/blademaster/*.patch -whitespace
 hardware/real_platform/cad/*.stp binary
 hardware/nakiri/meshes/*.obj binary
 hardware/nakiri/*.svg binary
+hardware/real_platform/camera_support/*.stp binary

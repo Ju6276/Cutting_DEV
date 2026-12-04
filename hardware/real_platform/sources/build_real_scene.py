@@ -84,6 +84,9 @@ report={'pose_equivalence_error_m':err,'joint_limits_passed':True,'initial_conta
 sys.path.insert(0,str(p.parent/'flange'))
 from install_flange import install
 install(out, out/'flange_alignment.json')
+sys.path.insert(0,str(p.parent/'camera_support'))
+from install_support import install as install_camera_support
+install_camera_support(out)
 sys.path.insert(0,str(p.parent))
 from verify_scene import verify
 final_report=verify(out)

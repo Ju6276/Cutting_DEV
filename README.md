@@ -28,7 +28,7 @@ Start from the [runtime guide](docs/OPERATIONS.md); assets and runs remain outsi
 ## Real platform and measured knife assets
 
 [Real platform README](hardware/real_platform/README.md): 260 × 260 × 15 mm mounting
-plate, centered UR10e, selected J1 = 72.103866°, portable scene and render sources.
+plate, centered UR10e, selected J1 = 72.103866°, portable scene and render sources, including the outward-facing camera stand on the opposite side.
 [Measured Nakiri README](hardware/nakiri/README.md): current 108 mm handle model,
 2D dimensions and 3D assets. These are standalone hardware candidates; the new
 Nakiri/lower holder is not installed in the training task. The supplied pinned PLA
