@@ -255,3 +255,7 @@ Torch/Warp共享显存：默认physics/reset前释放空闲Torch缓存，
 现场ROS1控制器沿用同一SliceIt来源补丁，新增刚度参数范围修正。
 UR内置补偿力采用独立native配置；空中增益与训练参数分开，
 来源和运行边界见[真机模块](../hardware/ur10e_ros1/README.md)。
+
+## Real platform
+
+The current [real platform](../hardware/real_platform/README.md) contains the UR10e, pinned PLA adapter and outward-facing camera stand. Its scene XML, local visual geometry and shared renderer describe one current assembly. The measured Nakiri remains a separate, uninstalled asset. Scene verification is distinct from FDCC cutting and measured hardware calibration.

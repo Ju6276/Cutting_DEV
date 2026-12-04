@@ -1,0 +1,122 @@
+{
+  "source": "../cad/platform_with_camera_support.stp",
+  "source_sha256": "56857dcf7c713ddf2ac209809127756ea4b8455c162ed112163953052110b5cd",
+  "units": "mm",
+  "cad": {
+    "solid_count": 26,
+    "tabletop_xy": [
+      1200,
+      1200
+    ],
+    "wood_panels": 2,
+    "panel_dimensions": [
+      1200,
+      600,
+      12
+    ],
+    "side_opening_xy": [
+      260,
+      260
+    ],
+    "opening_in_tabletop_local_xy": {
+      "min": [
+        0,
+        470
+      ],
+      "max": [
+        260,
+        730
+      ]
+    },
+    "tabletop_top_cad_z": 57.42152426384765,
+    "cad_lowest_z": -563.027,
+    "robot_in_file": false,
+    "mount_plate_in_file": false
+  },
+  "user_confirmed": {
+    "frame_material": "aluminum alloy",
+    "tabletop_material": "wood",
+    "mount_plate_thickness_mm": 15,
+    "mount_plate_location": "over the 260 x 260 mm side opening",
+    "robot": "UR10e",
+    "food_location": "tabletop in front of robot",
+    "mount_plate_dimensions_mm": [
+      260,
+      260,
+      15
+    ],
+    "mount_plate_support": "same aluminum profile top surface as the wood tabletop",
+    "mount_plate_top_above_tabletop_mm": 3,
+    "robot_base_centered_on_mount_plate": true,
+    "robot_working_direction": "from side opening toward tabletop interior",
+    "upper_adapter": {
+      "file": "../flange/UR_10.stl",
+      "material": "PLA",
+      "UR_dowel_direction": "tool0 -Y",
+      "ATI_dowel_direction": "+X",
+      "ATI_forward_reference": "+Y",
+      "lower_holder": "existing, future redesign for forward knife"
+    },
+    "camera_support": {
+      "source": "../cad/platform_with_camera_support.stp",
+      "side": "opposite robot",
+      "upper_arm_direction": "outward, beyond tabletop",
+      "material": "same aluminium as platform",
+      "camera_installed": false
+    }
+  },
+  "not_yet_measured": [
+    "mapping of confirmed working direction to UR10e base axes / J1 zero (verify using robot model and real mounting)",
+    "mounting hole pattern",
+    "as-built platform dimensions and board plane",
+    "redesigned flange and knife holder geometry / tool transform"
+  ],
+  "simulation_modified": false,
+  "cad_derived_mount_plate": {
+    "bounds_mm": {
+      "min": [
+        -67.92152426384803,
+        392.5,
+        45.421524263847544
+      ],
+      "max": [
+        192.07847573615197,
+        652.5,
+        60.421524263847544
+      ]
+    },
+    "assumption": "plate footprint exactly fills confirmed opening; no mounting holes inferred",
+    "robot_mount_center_cad_mm": [
+      62.07847573615197,
+      522.5,
+      60.421524263847544
+    ],
+    "working_direction_cad_unit_vector": [
+      1,
+      0,
+      0
+    ]
+  },
+  "scene_option": {
+    "name": "real",
+    "revision": "real_platform_camera_support_v3",
+    "status": "CAD layout candidate with user pinned flange and outward camera stand; final knife holder and real measurements pending",
+    "active_training_scene": false,
+    "existing_simulation_preserved": true,
+    "rigid_body_preview_built": true,
+    "base_yaw_rad": -1.5707963267948966,
+    "J1_delta_rad": 1.5707963267948966,
+    "joint_reference": "previous table-aligned IK preview, not unmeasured real pendant angles",
+    "selected_reference": "simulation tabletop cutting pose, J1 +90 degrees = 72.103866 degrees",
+    "pendant_angles_used_as_joint_targets": false,
+    "preserve_remaining_simulated_joints": true
+  },
+  "user_reported_robot_pose": {
+    "J1_change": "Measured +93.40 degrees between photos; candidate uses approximately +90 degrees",
+    "other_joints": "unchanged per user",
+    "reference_and_base_mount_yaw": "not yet measured; distinguish joint rotation from base installation rotation",
+    "working_direction_after_J1_rotation": "toward tabletop, confirmed by user",
+    "correction": "Earlier clockwise=-90 assumption superseded by measured pendant angles"
+  },
+  "simulation_modified_note": "Active training configuration unchanged; standalone candidate scene exists."
+}

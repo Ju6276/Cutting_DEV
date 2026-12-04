@@ -166,3 +166,9 @@ DiSECt软化弹簧与BladeMaster切削参数不能数值互换。当前材料/�
 建议 /dataHDD/dong/Experiments/Cutting_DEV/real2sim/<date>/<session>/。
 待办维护在[研究计划](RESEARCH.md#next-work)，测量结果写[结果](RESULTS.md)；
 不再新增设备交接清单。
+
+## 当前真实平台
+
+[当前装配与预览](../hardware/real_platform/README.md)：UR10e、260 × 260 × 15 mm安装板、12 mm木桌面、桌外相机支架，以及用户提供的PLA带销法兰。场景、导出和渲染使用该目录。
+
+[实测Nakiri](../hardware/nakiri/README.md)保存108 mm柄长、实测截面和刀片渐薄外形，尚未装入当前刀架。实际控制位姿与坐标标定使用现场测量。

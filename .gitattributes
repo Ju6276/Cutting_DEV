@@ -1,1 +1,7 @@
 integrations/blademaster/*.patch -whitespace
+
+# Preserve supplied CAD bytes and generated geometry without text diffs.
+hardware/real_platform/cad/*.stp binary
+hardware/nakiri/meshes/*.obj binary
+hardware/nakiri/*.svg binary
+hardware/real_platform/camera_support/*.stp binary

@@ -25,3 +25,13 @@ scripts/ (entries), configs/ (contracts), integrations/ (source provenance),
 [hardware/ur10e_ros1/](hardware/ur10e_ros1/README.md) (real UR10e controller and air commissioning).
 Start from the [runtime guide](docs/OPERATIONS.md); assets and runs remain outside Git.
 [Sources](docs/reference/SOURCES.md) · [Licenses](NOTICE.md).
+
+## Current real platform and measured knife assets
+
+[Current default real platform](hardware/real_platform/README.md): 260 × 260 × 15 mm mounting
+plate, centered UR10e, selected J1 = 72.103866°, portable scene and render sources, including the outward-facing camera stand on the opposite side.
+[Measured Nakiri README](hardware/nakiri/README.md): current 108 mm handle model,
+2D dimensions and 3D assets. The platform is the confirmed default real layout; the new
+Nakiri/lower holder remains a separate candidate and is not installed in the training task. The supplied pinned PLA
+upper adapter is installed in the standalone real scene. Unlike datasets and run outputs,
+these explicitly requested compact hardware assets are versioned here.

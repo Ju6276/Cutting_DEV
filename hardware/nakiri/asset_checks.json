@@ -1,0 +1,92 @@
+{
+  "checks": [
+    "blade: STL reimport closed, finite, positive volume",
+    "bolster: STL reimport closed, finite, positive volume",
+    "handle_wood: STL reimport closed, finite, positive volume",
+    "hidden_tang: STL reimport closed, finite, positive volume",
+    "rivet: STL reimport closed, finite, positive volume",
+    "knife_user_mass_310g.urdf: mesh paths and physically admissible inertia checked",
+    "knife_density_estimate.urdf: mesh paths and physically admissible inertia checked",
+    "Handle wood + tang + rivet volume matches outer envelope to <0.01%"
+  ],
+  "blade_thickness_sensitivity": [
+    {
+      "blade_spine_mm": 2.4,
+      "total_g": 256.29086730274634
+    },
+    {
+      "blade_spine_mm": 2.7,
+      "total_g": 271.70561653019524
+    },
+    {
+      "blade_spine_mm": 3.0,
+      "total_g": 287.12036575764415
+    }
+  ],
+  "not_tested": [
+    "independent confirmation of user measurements",
+    "robot mounting",
+    "simulator contact",
+    "GPU batch use",
+    "real robot deployment"
+  ],
+  "measured_thickness_geometry_check": {
+    "spine_mm": 2.7000000700354576,
+    "edge_mm": 0.5000000237487257,
+    "max_half_thickness_envelope_excess_mm": 1.1662530097211743e-07
+  },
+  "midblade_cross_section": [
+    {
+      "height_above_local_edge_mm": 0.0,
+      "mesh_thickness_mm": 0.500006929539513,
+      "expected_mm": 0.5000068855940812
+    },
+    {
+      "height_above_local_edge_mm": 8.0,
+      "mesh_thickness_mm": 1.051180060136235,
+      "expected_mm": 1.0508475265034938
+    },
+    {
+      "height_above_local_edge_mm": 16.0,
+      "mesh_thickness_mm": 1.6022510302327029,
+      "expected_mm": 1.6016950530069876
+    },
+    {
+      "height_above_local_edge_mm": 24.0,
+      "mesh_thickness_mm": 2.15314747132038,
+      "expected_mm": 2.152542579510481
+    },
+    {
+      "height_above_local_edge_mm": 32.0,
+      "mesh_thickness_mm": 2.7000000700354576,
+      "expected_mm": 2.7
+    },
+    {
+      "height_above_local_edge_mm": 40.0,
+      "mesh_thickness_mm": 2.7000000700354576,
+      "expected_mm": 2.7
+    },
+    {
+      "height_above_local_edge_mm": 48.0,
+      "mesh_thickness_mm": 2.7000000700354576,
+      "expected_mm": 2.7
+    }
+  ],
+  "handle_measurement_checks": {
+    "length_mm": 107.99999535083771,
+    "sections": {
+      "metal_join": {
+        "thickness_height_mm": [
+          17.500000074505806,
+          21.99999988079071
+        ]
+      },
+      "body": {
+        "thickness_height_mm": [
+          23.000000044703484,
+          27.9999990016222
+        ]
+      }
+    }
+  }
+}

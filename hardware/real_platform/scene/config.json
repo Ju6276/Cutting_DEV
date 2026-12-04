@@ -1,0 +1,46 @@
+{
+  "name": "real",
+  "revision": "real_platform_camera_support_v3",
+  "status": "current-real-platform",
+  "table_top_world_z_m": 0,
+  "base_position_m": [
+    -0.47,
+    0,
+    0.003
+  ],
+  "base_yaw_rad": -1.5707963267948966,
+  "q_initial_rad": [
+    1.2584498710357694,
+    -1.5046466275181765,
+    2.3479564238568815,
+    -2.2769942260320857,
+    -1.61490481979039,
+    2.832275332819983
+  ],
+  "q_initial_deg": [
+    72.10386633913232,
+    -86.20990141538434,
+    134.52799356762915,
+    -130.4621591272959,
+    -92.52723048932413,
+    162.27742298959558
+  ],
+  "training_enabled": false,
+  "collisions": "table/plate exact box geometry; profile/caster conservative box envelopes; existing robot collision hulls",
+  "tool_status": "User UR_10 PLA adapter; existing holder clocked +90 deg about ATI Z. Knife direction is ATI -X, not final forward +Y; new holder pending.",
+  "food": "not simulated; preview asset only",
+  "tool_bundle_provenance": "/dataHDD/dong/Assets/Cutting_DEV/robots/ur10e_ati_ikea_fdcc_v2",
+  "runtime_assets": "meshes/ (all XML assets bundled; original tool bundle needed only for rebuilding from source)",
+  "assembly_axes": "UR tool0 -Y dowel; ATI +X dowel; ATI +Y is the forward reference",
+  "sensor_origin": "ATI drawing 9230-05-1315: 3.5 mm from mounting face",
+  "flange_material": "PLA; solid density estimate 1240 kg/m3, infill unmeasured",
+  "camera_support": {
+    "source": "conjunto completo (1).stp",
+    "solid_count": 7,
+    "side": "opposite robot, +X",
+    "upper_arms": "outward, beyond tabletop +X edge",
+    "collision": "one fixed conservative envelope per profile, not one box over the entire stand",
+    "camera_installed": false
+  },
+  "default_for": "real_platform"
+}

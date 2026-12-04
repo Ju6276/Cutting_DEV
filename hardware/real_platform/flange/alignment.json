@@ -1,0 +1,136 @@
+{
+  "source_sha256": "2fd21a0937806fa5ab2be39b0349ed19352fa64c0b7bdba63079408d94a3ad24",
+  "source_units": "mm, inferred from UR diameter 63 and hole PCD50",
+  "watertight": true,
+  "ur_mating_plane_stl_z_mm": -15,
+  "ati_mating_plane_stl_z_mm": 48,
+  "mating_plane_separation_mm": 63,
+  "ur_pin_center_xy_mm": [
+    -3.498903114325847e-09,
+    -25.00000041083623
+  ],
+  "ati_pin_center_xy_mm": [
+    19.619999910521123,
+    0.0
+  ],
+  "ur_screw_centers_mm": [
+    [
+      17.677669582132683,
+      -17.677669491672592
+    ],
+    [
+      17.677669582153236,
+      17.67766949167708
+    ],
+    [
+      -17.67766958215323,
+      -17.67766949167708
+    ],
+    [
+      -17.677669582132676,
+      17.67766949167258
+    ]
+  ],
+  "ati_mount_screw_centers_mm": [
+    [
+      -19.321928047767795,
+      3.4069771865934415
+    ],
+    [
+      -19.32192804776261,
+      -3.406977186450041
+    ],
+    [
+      6.710435237637169,
+      18.43676946197235
+    ],
+    [
+      6.710435237780608,
+      -18.436769462028884
+    ],
+    [
+      12.611492765413976,
+      -15.029791990344572
+    ],
+    [
+      12.611492765372574,
+      15.029791990231498
+    ]
+  ],
+  "existing_holder_centers_in_ati_frame_mm": [
+    [
+      10.801228457649533,
+      -9.063306643724795
+    ],
+    [
+      -13.249665037323132,
+      -4.8224833517932675
+    ],
+    [
+      -13.249664054601384,
+      4.822484907229529
+    ],
+    [
+      10.801229064078356,
+      9.063303801482682
+    ],
+    [
+      2.4484374473376453,
+      13.88578918244602
+    ],
+    [
+      2.4484374463292595,
+      -13.88579004762644
+    ]
+  ],
+  "ur_max_center_error_mm": 6.479301476135901e-08,
+  "ati_mount_max_center_error_mm": 2.435722875791308e-07,
+  "holder_tool_side_max_center_error_mm": 2.8412777957336286e-06,
+  "pins_protrusion_mm": {
+    "UR": 4,
+    "ATI": 2
+  },
+  "nominal_receiver_pin_holes_mm": {
+    "UR_diameter": 6,
+    "UR_depth": 6.2,
+    "ATI_diameter": 3,
+    "ATI_depth": 5
+  },
+  "adapter_volume_cm3": 91.55032573341018,
+  "estimated_solid_PLA_mass_kg": 0.11352240390942862,
+  "density_kg_m3": 1240,
+  "center_of_mass_tool0_m": [
+    2.3143482464838137e-06,
+    -2.7622390383767885e-05,
+    0.02363375035529244
+  ],
+  "inertia_kg_m2": [
+    [
+      6.911568045708248e-05,
+      -5.50660880115394e-12,
+      -1.0336231766103874e-08
+    ],
+    [
+      -5.50660880115394e-12,
+      6.904238929807984e-05,
+      -8.017424810382917e-08
+    ],
+    [
+      -1.0336231766103874e-08,
+      -8.017424810382917e-08,
+      3.8264724809245234e-05
+    ]
+  ],
+  "holder_clocking_deg": 90,
+  "knife_direction_in_ati_frame": [
+    -1,
+    0,
+    0
+  ],
+  "ati_forward_axis": [
+    0,
+    1,
+    0
+  ],
+  "limits": "Hole centres checked against nominal drawings. Receiver components are geometric envelopes, not fully machined CAD. No thread/tolerance/fastener or hardware fit validation; retain original lower holder without adding new pin features."
+}

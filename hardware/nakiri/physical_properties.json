@@ -1,0 +1,253 @@
+{
+  "asset_version": "measured_handle_v4",
+  "units": "metres, kilograms",
+  "frame": {
+    "origin": "front-most blade point in x; blade mid-plane y=0; lowest nominal edge z=0",
+    "x": "front toward handle butt",
+    "y": "blade thickness direction",
+    "z": "up from cutting board; downstroke is -z",
+    "no_robot_mount_transform_defined": true
+  },
+  "components": {
+    "blade": {
+      "density_kg_m3": 7800.0,
+      "volume_m3": 1.91993992053822e-05,
+      "mass_kg": 0.14975531380198118,
+      "center_of_mass_m": [
+        0.09550895772101214,
+        -7.928681925469988e-11,
+        0.03186208871795721
+      ],
+      "inertia_about_component_com_kg_m2": [
+        [
+          2.56746353320955e-05,
+          -4.4603030948372664e-13,
+          -3.6396789557663497e-06
+        ],
+        [
+          -4.4603030948372664e-13,
+          0.0004518921882599831,
+          -2.0894278814301316e-14
+        ],
+        [
+          -3.6396789557663497e-06,
+          -2.0894278814301316e-14,
+          0.00042635812128384543
+        ]
+      ],
+      "watertight": true,
+      "winding_consistent": true,
+      "faces": 42520
+    },
+    "bolster": {
+      "density_kg_m3": 7800.0,
+      "volume_m3": 3.6915962354285266e-06,
+      "mass_kg": 0.02879445063634251,
+      "center_of_mass_m": [
+        0.20447494370623193,
+        -5.835189010786973e-20,
+        0.042851212275091
+      ],
+      "inertia_about_component_com_kg_m2": [
+        [
+          1.228594071939715e-06,
+          -3.1394314422146506e-21,
+          -5.60719673222515e-08
+        ],
+        [
+          -3.1394314422146506e-21,
+          1.7041561021893893e-06,
+          2.605559680435449e-10
+        ],
+        [
+          -5.60719673222515e-08,
+          2.605559680435449e-10,
+          1.1151105179945137e-06
+        ]
+      ],
+      "watertight": true,
+      "winding_consistent": true,
+      "faces": 2304
+    },
+    "handle_wood": {
+      "density_kg_m3": 1300.0,
+      "volume_m3": 4.256653348897035e-05,
+      "mass_kg": 0.05533649353566146,
+      "center_of_mass_m": [
+        0.27261816583510007,
+        2.1409683153191457e-09,
+        0.044203384996845306
+      ],
+      "inertia_about_component_com_kg_m2": [
+        [
+          4.335879317680549e-06,
+          4.045537691053408e-12,
+          -5.314865492349552e-07
+        ],
+        [
+          4.045537691053408e-12,
+          5.278959052852247e-05,
+          4.02045726348873e-11
+        ],
+        [
+          -5.314865492349552e-07,
+          4.02045726348873e-11,
+          5.192614310263764e-05
+        ]
+      ],
+      "watertight": true,
+      "winding_consistent": true,
+      "faces": 1746
+    },
+    "hidden_tang": {
+      "density_kg_m3": 7800.0,
+      "volume_m3": 3.3350527064198414e-06,
+      "mass_kg": 0.026013411110074762,
+      "center_of_mass_m": [
+        0.2558737330795383,
+        5.167213518099845e-20,
+        0.04331128896899782
+      ],
+      "inertia_about_component_com_kg_m2": [
+        [
+          4.60945352129223e-07,
+          3.439374108055639e-22,
+          -3.8252936657225805e-08
+        ],
+        [
+          3.439374108055639e-22,
+          1.644969382147398e-05,
+          5.821767012723482e-23
+        ],
+        [
+          -3.8252936657225805e-08,
+          5.821767012723482e-23,
+          1.6027768586009687e-05
+        ]
+      ],
+      "watertight": true,
+      "winding_consistent": true,
+      "faces": 208
+    },
+    "rivet": {
+      "density_kg_m3": 7800.0,
+      "volume_m3": 1.5135829315942142e-06,
+      "mass_kg": 0.011805946866434871,
+      "center_of_mass_m": [
+        0.23503314018094662,
+        -7.716864934873767e-08,
+        0.044352688754808654
+      ],
+      "inertia_about_component_com_kg_m2": [
+        [
+          4.402873570366689e-07,
+          -4.3223277100483033e-13,
+          -6.04178022695249e-11
+        ],
+        [
+          -4.3223277100483033e-13,
+          1.4602637573668755e-07,
+          9.08029551042313e-12
+        ],
+        [
+          -6.04178022695249e-11,
+          9.08029551042313e-12,
+          4.424906120493525e-07
+        ]
+      ],
+      "watertight": true,
+      "winding_consistent": true,
+      "faces": 278
+    }
+  },
+  "density_estimate": {
+    "total_mass_kg": 0.2717056159504948,
+    "center_of_mass_m": [
+      0.1645434828355081,
+      -2.9607371725057884e-09,
+      0.037179041574761595
+    ],
+    "inertia_about_com_kg_m2": [
+      [
+        4.161648982909891e-05,
+        5.3763109378401366e-11,
+        -0.0001283034774056385
+      ],
+      [
+        5.3763109378401366e-11,
+        0.0022140524757561764,
+        3.1546015451184705e-10
+      ],
+      [
+        -0.0001283034774056385,
+        3.1546015451184705e-10,
+        0.0021774643063727267
+      ]
+    ]
+  },
+  "user_specified_mass": {
+    "mass_kg": 0.31,
+    "source": "user-provided, not independently weighed",
+    "inertia_if_uniformly_scaled_kg_m2": [
+      [
+        4.748194770244007e-05,
+        6.134052050783189e-11,
+        -0.00014638666137469473
+      ],
+      [
+        6.134052050783189e-11,
+        0.002526102616920034,
+        3.5992133455383034e-10
+      ],
+      [
+        -0.00014638666137469473,
+        3.5992133455383034e-10,
+        0.0024843576847470602
+      ]
+    ],
+    "warning": "Scaling mass and inertia uniformly does not establish actual internal mass distribution."
+  },
+  "assumptions": {
+    "blade_height_mm": 52,
+    "transition_height_from_photo_handle_mm": 32.0,
+    "transition_z_asset_mm": 32.3817359344879,
+    "handle_centerline_and_maximum_section_position": "photo-based; maximum section represented near butt, not independently located",
+    "hidden_tang_mm": [
+      85,
+      3,
+      14
+    ],
+    "tang_construction_not_observed": true,
+    "surface_patterns_illustrative": true,
+    "rigid_body_model": true,
+    "curvature_profile": "Existing photo-based side outline retained; no measured radius or blade-face convexity profile",
+    "thickness_profile": "Above the extended lower edge at the handle front: constant 2.7 mm; below it: linear taper down to 0.5 mm at the curved cutting edge. Boundary rule user-confirmed; exact height and detailed grind curvature not measured."
+  },
+  "sources": {
+    "geometry": "https://www.ikea.com/de/de/p/fjaellroeding-nakiri-messer-damaszener-stahl-schwarz-20631465/",
+    "wood_density": "https://nunezhandles.com/en/pressed-wood/",
+    "steel_density_proxy_not_exact_knife_grade": "https://www.uddeholm.com/app/uploads/sites/242/2024/05/Tech-Uddeholm-Stavax-ESR-EN.pdf"
+  },
+  "user_measurements": {
+    "date": "2026-11-30",
+    "black_handle_length_mm": 108,
+    "handle_body_major_minor_mm": [
+      28,
+      23
+    ],
+    "handle_metal_join_major_minor_mm": [
+      22,
+      17.5
+    ],
+    "ellipse_orientation": "major axis vertical in blade plane; minor axis thickness direction",
+    "blade_spine_thickness_mm": 2.7,
+    "blade_edge_thickness_mm": 0.5,
+    "precision": "approximate user measurement; no uncertainty supplied",
+    "blade_curvature": "slight curvature reported, magnitude not measured",
+    "taper_boundary": "extension of lower handle edge, clarified by user; not a 10 mm bevel"
+  },
+  "fixed_geometry_density_range_kg": [
+    0.26680332616816377,
+    0.28215583194859073
+  ]
+}
