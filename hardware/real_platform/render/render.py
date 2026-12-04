@@ -24,15 +24,11 @@ for a in load('mesh_data.json'):
 for a in json.loads(gzip.decompress((p.parent/'camera_support/meshes.json.gz').read_bytes())):
  mesh('Camera_support_'+str(a['id']),a['vertices'],a['faces'],al)
 bpy.ops.mesh.primitive_cube_add(size=1,location=(-.47,0,-.0045));o=bpy.context.object;o.name='Confirmed_260x260x15_plate';o.dimensions=(.260,.260,.015);o.data.materials.append(plate)
-robots=[]
-for variant,filename in [('table','robot_meshes_real.json')]:
- group=[]
- for i,a in enumerate(load(filename)):
-  color=a['color'];metal=.25;rough=.38
-  if a['name'] in ['ikea_knife','ati_mini45_body']:color=[.63,.66,.69];metal=.8;rough=.26
-  if a['name'] in ['user_ur_adapter','user_knife_holder']:color=[.12,.14,.16];metal=0;rough=.5
-  ob=mesh(variant+'_'+a['name']+'_'+str(i),a['vertices'],a['faces'],mat(variant+'material'+str(i),color,metal,rough),True);ob.hide_render=(variant=='original');group.append(ob)
- robots.append(group)
+for i,a in enumerate(load('robot_meshes_real.json')):
+ color=a['color'];metal=.25;rough=.38
+ if a['name'] in ['ikea_knife','ati_mini45_body']:color=[.63,.66,.69];metal=.8;rough=.26
+ if a['name'] in ['user_ur_adapter','user_knife_holder']:color=[.12,.14,.16];metal=0;rough=.5
+ mesh('table_'+a['name']+'_'+str(i),a['vertices'],a['faces'],mat('table_material'+str(i),color,metal,rough),True)
 food=load('food_mesh.json');mesh('Existing_cucumber_asset',food['vertices'],food['faces'],mat('Cucumber skin',(.075,.22,.025),0,.6),True)
 s=bpy.context.scene;s.render.engine='CYCLES';s.cycles.device='CPU';s.cycles.samples=64;s.cycles.use_denoising=False;s.render.threads_mode='FIXED';s.render.threads=4
 s.world.use_nodes=True;s.world.node_tree.nodes['Background'].inputs[0].default_value=(.85,.88,.92,1);s.world.node_tree.nodes['Background'].inputs[1].default_value=.55

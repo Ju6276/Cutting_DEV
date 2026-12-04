@@ -162,14 +162,8 @@ DiSECt软化弹簧与BladeMaster切削参数不能数值互换。当前材料/�
 待办维护在[研究计划](RESEARCH.md#next-work)，测量结果写[结果](RESULTS.md)；
 不再新增设备交接清单。
 
-## 新平台与 Nakiri 候选资产（2026-12-01）
+## 当前真实平台
 
-[平台说明与预览](../hardware/real_platform/README.md)保存用户确认的金属板、UR10e位置、
-J1=72.103866°的仿真参考姿态，以及可用相对路径加载的场景。
-[新刀说明](../hardware/nakiri/README.md)保存108 mm柄长、实测截面和刀片渐薄外形。
-此处的 real 是独立布局候选，不替换本文前述旧刀训练bundle、ROS现场配置或真机标定。
-新刀架尚未设计接入；上方法兰已按下方2026-12-01记录替换，原切割任务及其奖励未改动。
+[当前装配与预览](../hardware/real_platform/README.md)：UR10e、260 × 260 × 15 mm安装板、12 mm木桌面、桌外相机支架，以及用户提供的PLA带销法兰。场景、导出和渲染使用该目录。
 
-2026-12-01更新：real候选上方法兰已替换为用户的UR_10.stl，PLA；ATI +Y作为前向，旧刀架仍按孔位安装，当前刀尖朝ATI −X。见[带销法兰装配](../hardware/real_platform/flange/README.md)。这不修改ROS调试配置或已训练策略的传感器接口。
-
-2026-12-04：real候选加入新版STEP的7根相机支架型材，位于机器人对侧、向桌外悬伸；没有新增相机模型或改变真机配置。见[支架装配与视图](../hardware/real_platform/camera_support/README.md)。
+[实测Nakiri](../hardware/nakiri/README.md)保存108 mm柄长、实测截面和刀片渐薄外形，尚未装入当前刀架。实际控制位姿与坐标标定使用现场测量。

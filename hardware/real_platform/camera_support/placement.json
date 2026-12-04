@@ -1,7 +1,6 @@
 {
   "source_file": "../cad/platform_with_camera_support.stp",
   "source_sha256": "56857dcf7c713ddf2ac209809127756ea4b8455c162ed112163953052110b5cd",
-  "unchanged_platform_solids": 19,
   "added_support_solids": 7,
   "source_to_world_mm": {
     "rotation": [
@@ -309,5 +308,6 @@
         "volume_mm3": 1510234.9552279976
       }
     }
-  ]
+  ],
+  "platform_solids": 19
 }

@@ -1,9 +1,9 @@
 {
-  "source": "../cad/platform.stp",
-  "source_sha256": "df5b79560fa340307391462c1c3f0e408dd0cbd17ff27d85c2874e84d9b14fa1",
+  "source": "../cad/platform_with_camera_support.stp",
+  "source_sha256": "56857dcf7c713ddf2ac209809127756ea4b8455c162ed112163953052110b5cd",
   "units": "mm",
   "cad": {
-    "solid_count": 19,
+    "solid_count": 26,
     "tabletop_xy": [
       1200,
       1200

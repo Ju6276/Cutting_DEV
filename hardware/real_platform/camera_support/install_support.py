@@ -41,6 +41,8 @@ def install(scene):
     (scene/'scene.xml').write_text(ET.tostring(root,encoding='unicode')+'\n')
     p=scene/'config.json';config=json.loads(p.read_text())
     config['revision']='real_platform_camera_support_v3'
+    config['status']='current-real-platform'
+    config['default_for']='real_platform'
     config['camera_support']={'source':'conjunto completo (1).stp',
         'solid_count':7,'side':'opposite robot, +X','upper_arms':'outward, beyond tabletop +X edge',
         'collision':'one fixed conservative envelope per profile, not one box over the entire stand',

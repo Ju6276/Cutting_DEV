@@ -252,16 +252,6 @@ Torch/Warp共享显存：默认physics/reset前释放空闲Torch缓存，
 不自动减环境数、不吞OOM。日志区分当前阶段峰值与已结束阶段。
 实测修复/旧任务结果只在[结果](RESULTS.md)记录，不在方法里累积开发日记。
 
-## Standalone real-platform assets (2026-12-01)
+## Real platform
 
-The [real-platform package](../hardware/real_platform/README.md) and
-[measured Nakiri](../hardware/nakiri/README.md) are versioned layout/geometry
-candidates. Their source generators and diagnostic joint-hold check do not change
-training, FDCC, task rewards, collision rules of the active task, or deployed tool transforms.
-
-2026-12-01: the standalone real scene now contains the supplied pinned PLA adapter.
-ATI mounting/reference transforms and rigid-body inertia were updated there only.
-The active training and ROS sensor contracts are unchanged; see
-[flange alignment](../hardware/real_platform/flange/README.md).
-
-2026-12-04: the standalone real scene includes the seven added camera-stand profiles extracted from the user STEP. They are rigidly relocated to the opposite frame rail, with upper arms outside the tabletop. Rendering and per-profile collision envelopes share the same placed geometry; training/control interfaces are unchanged.
+The current [real platform](../hardware/real_platform/README.md) contains the UR10e, pinned PLA adapter and outward-facing camera stand. Its scene XML, local visual geometry and shared renderer describe one current assembly. The measured Nakiri remains a separate, uninstalled asset. Scene verification is distinct from FDCC cutting and measured hardware calibration.

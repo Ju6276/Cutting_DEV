@@ -25,12 +25,12 @@ scripts/ (entries), configs/ (contracts), integrations/ (source provenance).
 Start from the [runtime guide](docs/OPERATIONS.md); assets and runs remain outside Git.
 [Sources](docs/reference/SOURCES.md) · [Licenses](NOTICE.md).
 
-## Real platform and measured knife assets
+## Current real platform and measured knife assets
 
-[Real platform README](hardware/real_platform/README.md): 260 × 260 × 15 mm mounting
+[Current real platform](hardware/real_platform/README.md): 260 × 260 × 15 mm mounting
 plate, centered UR10e, selected J1 = 72.103866°, portable scene and render sources, including the outward-facing camera stand on the opposite side.
 [Measured Nakiri README](hardware/nakiri/README.md): current 108 mm handle model,
-2D dimensions and 3D assets. These are standalone hardware candidates; the new
-Nakiri/lower holder is not installed in the training task. The supplied pinned PLA
+2D dimensions and 3D assets. The platform is the current real layout; the new
+Nakiri/lower holder remains a separate, uninstalled asset. The supplied pinned PLA
 upper adapter is installed in the standalone real scene. Unlike datasets and run outputs,
 these explicitly requested compact hardware assets are versioned here.

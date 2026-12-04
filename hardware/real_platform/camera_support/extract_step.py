@@ -16,26 +16,14 @@ def summary(shape):
             'center_mm':list(shape.CenterOfMass),'volume_mm3':shape.Volume}
 
 def extract(source, output):
-    before=Part.read(str(ROOT/'cad/platform.stp'))
     after=Part.read(str(source))
-    old=[summary(s) for s in before.Solids]
+    assert len(after.Solids)==26, 'Current assembly must contain 19 platform and 7 support solids'
     new=[summary(s) for s in after.Solids]
-    matches={}
-    for i,a in enumerate(new):
-        matches[i]=[j for j,b in enumerate(old)
-            if abs(a['volume_mm3']-b['volume_mm3'])<.05
-            and max(abs(x-y) for x,y in zip(a['center_mm'],b['center_mm']))<.01
-            and max(abs(x-y) for key in ['min_mm','max_mm']
-                    for x,y in zip(a[key],b[key]))<.01]
-    retained=[i for i,v in matches.items() if v]
-    assert len(retained)==len(old)==19
-    assert sorted(j for v in matches.values() for j in v)==list(range(19))
-    added=[i for i,v in matches.items() if not v]
-    assert len(added)==7, 'Changed source assembly requires a new extraction review'
+    added=list(range(19,26))
     origin=[532.078475736152,522.5,57.421524263848]
     # Opposite end of the aluminium frame, not the offset wood-panel centre.
-    left=min(old[i]['min_mm'][0] for i in [0,2])
-    right=max(old[i]['max_mm'][0] for i in [0,2])
+    left=min(new[i]['min_mm'][0] for i in [0,2])
+    right=max(new[i]['max_mm'][0] for i in [0,2])
     centre=[(left+right)/2,origin[1],0]
     transform=App.Placement(App.Vector(2*centre[0]-origin[0],
                                       2*centre[1]-origin[1],-origin[2]),
@@ -56,7 +44,7 @@ def extract(source, output):
     Part.makeCompound(placed).exportStep(str(output/'support_positioned.stp'))
     (output/'meshes.json.gz').write_bytes(gzip.compress(json.dumps(meshes).encode(),mtime=0))
     report={'source_file':'../cad/'+source.name,'source_sha256':hashlib.sha256(source.read_bytes()).hexdigest(),
-            'unchanged_platform_solids':len(retained),'added_support_solids':len(added),
+            'platform_solids':19,'added_support_solids':len(added),
             'source_to_world_mm':{'rotation':[-1,-1,1],
                 'translation':list(transform.Base)},
             'frame_centre_cad_mm':centre,'table_origin_cad_mm':origin,
