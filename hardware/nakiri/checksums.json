@@ -1,5 +1,5 @@
 {
-  "README.md": "8297256447890a0204013a650b0db287527f0d8dee56336c02ff5d309a7d1980",
+  "README.md": "2186ed8bdf5e168bc1e311e28021843be3ccb8ef0a08b8629a730768c52d3044",
   "asset_checks.json": "e1a2a95374995d04a6a512abfb75ceb4c1757d4fee4aacaad76bb8faa1bff1b4",
   "build_asset.py": "abc6bf1ef02bacf103aa78b5c0465f91e41fbc64e6461e0b172d5673492e1acb",
   "check_asset.py": "45175ef46338e454ac197d370f31970b94c54c891b64fdb458df928aed1fd1c7",
@@ -32,6 +32,7 @@
   "nakiri_dimensions_v5.pdf": "b63b35bbae17e0686b5956fb3e91a758bdb850b1f5651fec34f465fdbdacb4dc",
   "nakiri_dimensions_v5.png": "39a37888a00bd2beb508b71e64a9e609af472523cbedb613a810f6fe841c1f1c",
   "nakiri_dimensions_v5.svg": "12fef1f8b15d7d301a3fd961a8766af3fe6286882ef5c1a4dbe793772100b28a",
+  "nakiri_studio.blend": "c1e2c5b3e77ce10e607476db8eb6b1e481009fb5ce5c4ca026757136afe38ebe",
   "nakiri_visual.glb": "d9649b9d2cfd8679aa7b6ce9163ffd61a1795c910059c29bdb5b3c4a99809f1d",
   "physical_properties.json": "7c0394b818ab052c3b32fff3d85abb6840bf0e636133a19b319dbe3f32baba7c",
   "preview_side.png": "661637baf35273bf3e5552d6a253af0309c23721e05808688e7773d67cdcf82d",
